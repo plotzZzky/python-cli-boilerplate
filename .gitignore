@@ -1,0 +1,29 @@
+# Git
+.git/
+
+# IDEs
+.idea/
+
+# Ambiente Virtual
+/venv/
+./venv/
+
+# Arquivos gerados para o pip
+/dist/
+/build/
+/src/*
+!/src/cli_boilerplate
+
+# Arquivos de migração
+**/migrations/
+
+# Arquivos de Cache do Python
+**/__pycache__/
+
+# Arquivos de Banco de Dados
+*.sqlite3
+
+# Arquivos Python compilados
+*.pyc
+
+
