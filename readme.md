@@ -14,6 +14,12 @@ O **`python-cli-boilerplate`** oferece uma base simples e configurável para ini
 * **Funções integradas** para sair, reiniciar ou limpar o terminal.
 
 ---
+### Instalação 📦:
+``` python
+  pip install python-cli-boilerplate
+```
+
+---
 ### Licença:
 
 Este projeto está licenciado sob a **MIT License**.
